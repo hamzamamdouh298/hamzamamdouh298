@@ -8,7 +8,7 @@
   
 <h1 align="center" style="color: #FF4500;"> Hello, I'm Hamza Mamdouh Or Sam </h1>
 <h3 align="center" style="color: #FF4500;">
-  A SE student at @AASTMT with expertise in ReactJS, Flutter development, and UI/UX design, striving to become a Full Stack Engineer. 
+ Product Designer Is my soul | Full Stack Engineer | Product Designer 🎨 | SWE Graduate @ AASTMT
 </h3>
 
 <h3 align="left">Connect with me:</h3>

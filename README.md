@@ -4,7 +4,7 @@
   </a>
 </div>
 
-<img src="https://github.com/user-attachments/assets/2c9a249b-b777-4ed6-a1b0-b62f82242c55" alt="2" width="100%" />
+<img width="1584" height="396" alt="LINKEDIN BNN" src="https://github.com/user-attachments/assets/bbd92f6c-db64-46e0-b240-3c81288d7ec7" />
   
 <h1 align="center" style="color: #FF4500;"> Hello, I'm Hamza Mamdouh Or Sam </h1>
 <h3 align="center" style="color: #FF4500;">

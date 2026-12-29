@@ -4,8 +4,7 @@
   </a>
 </div>
 
-<img width="1584" height="396" alt="LINKEDIN BNN" src="https://github.com/user-attachments/assets/bbd92f6c-db64-46e0-b240-3c81288d7ec7" />
-  
+<img width="1117" height="1409" alt="mee" src="https://github.com/user-attachments/assets/dc6eac72-9837-4c36-8020-513803ac9f60" />  
 <h1 align="center" style="color: #FF4500;"> Hello, I'm Hamza Mamdouh Or Sam </h1>
 <h3 align="center" style="color: #FF4500;">
  Product Designer Is my soul | Full Stack Engineer | Product Designer 🎨 | SWE Graduate @ AASTMT
